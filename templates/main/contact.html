@@ -1,0 +1,83 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact Mayur Khaniya | Get in Touch{% endblock %}
+
+{% block content %}
+<div class="max-w-6xl mx-auto px-6 py-12 space-y-16">
+    <div class="text-center max-w-xl mx-auto space-y-4">
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight">Get in Touch</h1>
+        <p class="text-gray-400 text-sm">Have an automation project in mind? Reach out and let's build something world-class.</p>
+    </div>
+
+    <!-- Contact Grid -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Contact Information -->
+        <div class="lg:col-span-5 space-y-8">
+            <div class="glass-card p-8 rounded-2xl border border-white/5 space-y-6">
+                <h3 class="text-xl font-bold text-white">Contact Info</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Feel free to drop a message, send an email, or book a direct calendar slot. Let me review your requirements and outline a plan.
+                </p>
+                
+                <div class="space-y-4 text-sm text-gray-300">
+                    <div class="flex items-center gap-3">
+                        <i data-lucide="mail" class="w-5 h-5 text-indigo-400"></i>
+                        <a href="mailto:khaniyamayur920@gmail.com" class="hover:text-white transition">khaniyamayur920@gmail.com</a>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i data-lucide="message-square" class="w-5 h-5 text-emerald-400"></i>
+                        <a href="https://wa.me/919327217400" target="_blank" class="hover:text-white transition">+91 93272 17400 (WhatsApp)</a>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i data-lucide="map-pin" class="w-5 h-5 text-purple-400"></i>
+                        <span>Rajkot, Gujarat, India</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Floating helper note -->
+            <div class="p-6 rounded-2xl bg-indigo-500/5 border border-indigo-500/10 text-xs text-indigo-300 flex items-start gap-3">
+                <i data-lucide="shield-check" class="w-5 h-5 shrink-0"></i>
+                <p class="leading-relaxed">
+                    <strong>Secure Storage Guarantee</strong>: All data transmitted through this form is recorded securely in a relational MySQL database server and is protected against third-party collection.
+                </p>
+            </div>
+        </div>
+
+        <!-- Contact Form Card -->
+        <div class="lg:col-span-7 bg-white/2 glass-card p-8 rounded-3xl border border-white/10 shadow-2xl">
+            <h3 class="text-xl font-bold text-white mb-6">Send a Message</h3>
+            
+            <form id="contact-form" action="{% url 'main:contact' %}" method="POST" class="space-y-6">
+                {% csrf_token %}
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-400 mb-2">Name</label>
+                        {{ form.name }}
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-400 mb-2">Email Address</label>
+                        {{ form.email }}
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-gray-400 mb-2">Subject</label>
+                    {{ form.subject }}
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-gray-400 mb-2">Message Description</label>
+                    {{ form.message }}
+                </div>
+                
+                <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm transition shadow-lg shadow-indigo-600/10 hover:shadow-indigo-600/20">
+                    Send Message
+                </button>
+            </form>
+            
+            <!-- AJAX Response Alert -->
+            <div id="contact-response" class="hidden"></div>
+        </div>
+    </section>
+</div>
+{% endblock %}

@@ -1,0 +1,51 @@
+<footer class="mt-20 border-t border-white/5 bg-[#090c14] py-12 px-6">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+        <!-- Brand Segment -->
+        <div class="space-y-4 col-span-1 md:col-span-2">
+            <h3 class="text-xl font-bold text-white tracking-tight">
+                <span class="bg-gradient-to-r from-indigo-400 to-cyan-400 bg-clip-text text-transparent">MK</span> Mayur Khaniya
+            </h3>
+            <p class="text-gray-400 text-sm max-w-sm leading-relaxed">
+                Premium AI Automation Engineer and Django Developer. Engineering high-performance web systems, custom bots, and autonomous startup workflows.
+            </p>
+            <div class="flex items-center gap-4 text-gray-400">
+                <a href="https://github.com/mayurkhaniya1/" target="_blank" class="hover:text-white transition" aria-label="GitHub">
+                    <i data-lucide="github" class="w-5 h-5"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="hover:text-white transition" aria-label="LinkedIn">
+                    <i data-lucide="linkedin" class="w-5 h-5"></i>
+                </a>
+                <a href="https://twitter.com" target="_blank" class="hover:text-white transition" aria-label="Twitter">
+                    <i data-lucide="twitter" class="w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Links Column -->
+        <div>
+            <h4 class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-4">Sitemap</h4>
+            <ul class="space-y-2 text-sm text-gray-400">
+                <li><a href="{% url 'main:home' %}" class="hover:text-indigo-400 transition">Home</a></li>
+                <li><a href="{% url 'main:about' %}" class="hover:text-indigo-400 transition">About</a></li>
+                <li><a href="{% url 'main:services' %}" class="hover:text-indigo-400 transition">Services</a></li>
+                <li><a href="{% url 'main:projects' %}" class="hover:text-indigo-400 transition">Projects</a></li>
+                <li><a href="{% url 'blog:blog_list' %}" class="hover:text-indigo-400 transition">Blog Feed</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact Options -->
+        <div class="space-y-4">
+            <h4 class="text-xs font-semibold uppercase tracking-wider text-gray-400">Instant Connect</h4>
+            <p class="text-sm text-gray-400">Need immediate answers? Start a conversation on WhatsApp directly.</p>
+            <a href="https://wa.me/919327217400?text=Hi%20Mayur,%20I%20am%20interested%20in%20an%20AI%20Automation%20system." target="_blank" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600/10 border border-emerald-500/20 text-emerald-400 hover:bg-emerald-600/20 font-semibold text-sm transition duration-200">
+                <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp Chat
+            </a>
+        </div>
+    </div>
+
+    <!-- Divider -->
+    <div class="max-w-7xl mx-auto pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-4">
+        <p>&copy; {% now "Y" %} Mayur Khaniya. All rights reserved.</p>
+        <p>Built with Django, MySQL & Tailwind CSS.</p>
+    </div>
+</footer>

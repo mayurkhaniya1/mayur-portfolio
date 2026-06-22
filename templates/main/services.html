@@ -1,0 +1,103 @@
+{% extends 'base.html' %}
+
+{% block title %}Services | Mayur Khaniya - AI Automation & Django Solutions{% endblock %}
+
+{% block content %}
+<div class="max-w-7xl mx-auto px-6 py-12 space-y-20">
+    <div class="text-center max-w-xl mx-auto space-y-4">
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight">Services & Solutions</h1>
+        <p class="text-gray-400 text-sm">Custom automation frameworks engineered to cut processing costs and optimize lead flow.</p>
+    </div>
+
+    <!-- Services Detailed Grid -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Card 1 -->
+        <div class="glass-card p-8 rounded-2xl border border-white/5 space-y-6">
+            <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center">
+                <i data-lucide="bot" class="w-6 h-6"></i>
+            </div>
+            <div class="space-y-2">
+                <h2 class="text-2xl font-bold text-white">AI WhatsApp Bots</h2>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Deploy chat workflows on WhatsApp that parse natural language. We build nodes that automatically register customer reservations directly inside your local calendar, query item inventories, and route sales leads to your reps.
+                </p>
+            </div>
+            <ul class="space-y-2 text-xs text-gray-500">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-indigo-400"></i> WhatsApp Business API Setup</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-indigo-400"></i> NLP & Auto-Reply Routing</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-indigo-400"></i> Appointment System Syncing</li>
+            </ul>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="glass-card p-8 rounded-2xl border border-white/5 space-y-6">
+            <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 flex items-center justify-center">
+                <i data-lucide="server" class="w-6 h-6"></i>
+            </div>
+            <div class="space-y-2">
+                <h2 class="text-2xl font-bold text-white">Django Backend Architectures</h2>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    High-performance backend structures constructed using Python Django. We write secure models, custom user permissions, relational database schemas (MySQL, PostgreSQL), and caching policies to maintain high performance under heavy load.
+                </p>
+            </div>
+            <ul class="space-y-2 text-xs text-gray-500">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i> Custom User Models & Security</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i> Relational MySQL Database setup</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i> Query Profiling & Index Optimization</li>
+            </ul>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="glass-card p-8 rounded-2xl border border-white/5 space-y-6">
+            <div class="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-500/20 text-purple-400 flex items-center justify-center">
+                <i data-lucide="git-merge" class="w-6 h-6"></i>
+            </div>
+            <div class="space-y-2">
+                <h2 class="text-2xl font-bold text-white">REST API Engineering</h2>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Building secure endpoints using Django REST Framework. Connect your mobile applications or third-party web apps to a central database system, with complete Token/JWT authentication and request rate-limiting configurations.
+                </p>
+            </div>
+            <ul class="space-y-2 text-xs text-gray-500">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-purple-400"></i> REST API CRUD Endpoints</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-purple-400"></i> JWT & Token Authentication</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-purple-400"></i> Automated API Documentation (Swagger)</li>
+            </ul>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="glass-card p-8 rounded-2xl border border-white/5 space-y-6">
+            <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 flex items-center justify-center">
+                <i data-lucide="shopping-bag" class="w-6 h-6"></i>
+            </div>
+            <div class="space-y-2">
+                <h2 class="text-2xl font-bold text-white">E-commerce Automations</h2>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Synchronize your online storefront (Shopify, WooCommerce) with delivery dispatch tables. Automate product stock monitoring, trigger order webhooks, generate invoices automatically, and schedule shipping updates.
+                </p>
+            </div>
+            <ul class="space-y-2 text-xs text-gray-500">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Webhook Event Listeners</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Inventory Syncing Nodes</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Automatic PDF Invoice Emailing</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Bottom Connect -->
+    <section class="glass-card rounded-2xl p-8 sm:p-12 text-center border border-white/5 space-y-6 max-w-4xl mx-auto shadow-xl">
+        <h2 class="text-2xl sm:text-3xl font-bold text-white">Ready to streamline your systems?</h2>
+        <p class="text-gray-400 text-sm max-w-lg mx-auto">
+            Book a consulting session to mapping out your database architecture, bot triggers, and webhook endpoints.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4 pt-2">
+            <a href="{% url 'main:booking' %}" class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm shadow-md transition">
+                Book Booking Slot
+            </a>
+            <a href="{% url 'main:contact' %}" class="px-6 py-3 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 text-white font-semibold text-sm transition">
+                Send Inquiries
+            </a>
+        </div>
+    </section>
+</div>
+{% endblock %}

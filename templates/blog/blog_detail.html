@@ -1,0 +1,96 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{{ post.title }} | Mayur Khaniya Blog{% endblock %}
+
+{% block meta_description %}{{ post.summary }}{% endblock %}
+
+{% block content %}
+<div class="max-w-4xl mx-auto px-6 py-12 space-y-16">
+    <!-- Back to Feed -->
+    <a href="{% url 'blog:blog_list' %}" class="inline-flex items-center gap-1 text-sm font-semibold text-gray-400 hover:text-white transition">
+        <i data-lucide="arrow-left" class="w-4 h-4"></i> Back to Blog Feed
+    </a>
+
+    <!-- Article Header -->
+    <header class="space-y-6">
+        <div class="flex items-center gap-4 text-xs font-semibold uppercase tracking-wider">
+            <span class="text-indigo-400">{{ post.category.name }}</span>
+            <span class="text-gray-600">&bull;</span>
+            <span class="text-gray-500">{{ post.created_at|date:"F d, Y" }}</span>
+        </div>
+        
+        <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
+            {{ post.title }}
+        </h1>
+        
+        <div class="flex items-center gap-3 text-xs text-gray-500 pb-6 border-b border-white/5">
+            <span class="font-medium text-gray-300">By Mayur Khaniya</span>
+            <span>&bull;</span>
+            <span class="flex items-center gap-1"><i data-lucide="clock" class="w-3.5 h-3.5"></i> {{ post.read_time }} min read</span>
+        </div>
+    </header>
+
+    <!-- Main Content Body -->
+    <article class="prose prose-invert max-w-none text-gray-300 leading-relaxed text-base sm:text-lg space-y-6">
+        <!-- Render summary abstract in highlight callout -->
+        <p class="text-white font-medium text-lg border-l-2 border-indigo-500 pl-4 py-1 italic">
+            {{ post.summary }}
+        </p>
+        
+        <!-- Render main body content -->
+        <div class="whitespace-pre-line space-y-4">
+            {{ post.body }}
+        </div>
+    </article>
+
+    <!-- Comments Section -->
+    <section class="border-t border-white/5 pt-12 space-y-8">
+        <h3 class="text-2xl font-bold text-white flex items-center gap-2">
+            <i data-lucide="message-square" class="w-5 h-5 text-indigo-400"></i> Comments ({{ comments.count }})
+        </h3>
+
+        <!-- Comments Logs -->
+        <div class="space-y-6">
+            {% for comment in comments %}
+            <div class="glass-card p-6 rounded-2xl border border-white/5 space-y-2">
+                <div class="flex items-center justify-between text-xs">
+                    <span class="font-bold text-white">{{ comment.name }}</span>
+                    <span class="text-gray-500">{{ comment.created_at|date:"M d, Y" }}</span>
+                </div>
+                <p class="text-gray-400 text-sm leading-relaxed">{{ comment.body }}</p>
+            </div>
+            {% empty %}
+            <p class="text-gray-500 text-sm italic">No comments yet. Be the first to start the discussion!</p>
+            {% endfor %}
+        </div>
+
+        <!-- Add Comment Form -->
+        <div class="bg-white/2 p-6 sm:p-8 rounded-2xl border border-white/5 space-y-6">
+            <h4 class="font-bold text-white text-lg">Leave a Comment</h4>
+            
+            <form action="{% url 'blog:blog_detail' slug=post.slug %}" method="POST" class="space-y-4">
+                {% csrf_token %}
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-400 mb-1.5">Name</label>
+                        {{ comment_form.name }}
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-400 mb-1.5">Email Address</label>
+                        {{ comment_form.email }}
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-gray-400 mb-1.5">Your Comment</label>
+                    {{ comment_form.body }}
+                </div>
+                
+                <button type="submit" class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm transition">
+                    Post Comment
+                </button>
+            </form>
+        </div>
+    </section>
+</div>
+{% endblock %}

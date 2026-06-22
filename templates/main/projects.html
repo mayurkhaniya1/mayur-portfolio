@@ -1,0 +1,116 @@
+{% extends 'base.html' %}
+
+{% block title %}Projects Showcase | Mayur Khaniya - AI Automation Portfolio{% endblock %}
+
+{% block content %}
+<div class="max-w-7xl mx-auto px-6 py-12 space-y-16">
+    <div class="text-center max-w-xl mx-auto space-y-4">
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight">Case Studies & Projects</h1>
+        <p class="text-gray-400 text-sm">Explore live automation platforms and production-ready applications engineered by Mayur.</p>
+    </div>
+
+    <!-- Projects Grid -->
+    <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Project 1: AI WhatsApp Bot -->
+        <div class="glass-card glass-card-hover rounded-2xl border border-white/5 overflow-hidden flex flex-col justify-between">
+            <div class="p-6 sm:p-8 space-y-4">
+                <span class="text-[10px] font-semibold tracking-wider uppercase bg-indigo-500/10 text-indigo-400 px-3 py-1 rounded-full">AI Automation</span>
+                <h2 class="text-2xl font-bold text-white">AI WhatsApp Bot</h2>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Designed an NLP-driven chatbot leveraging WhatsApp Business Cloud APIs. The system intercepts user messages, answers queries about service pricing, and records reservation requests directly inside the MySQL database using webhooks.
+                </p>
+                <div class="flex flex-wrap gap-2 pt-2">
+                    <span class="text-[10px] text-gray-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/5">Django</span>
+                    <span class="text-[10px] text-gray-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/5">WhatsApp API</span>
+                    <span class="text-[10px] text-gray-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/5">MySQL</span>
+                </div>
+            </div>
+            <div class="p-6 border-t border-white/5 bg-white/2 flex justify-between items-center text-xs">
+                <a href="https://github.com/mayurkhaniya1/" target="_blank" class="text-gray-400 hover:text-white transition flex items-center gap-1.5"><i data-lucide="github" class="w-4 h-4"></i> Code Repository</a>
+                <span class="text-emerald-400 font-semibold flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Live</span>
+            </div>
+        </div>
+
+        <!-- Project 2: Logistics Automation System -->
+        <div class="glass-card glass-card-hover rounded-2xl border border-white/5 overflow-hidden flex flex-col justify-between">
+            <div class="p-6 sm:p-8 space-y-4">
+                <span class="text-[10px] font-semibold tracking-wider uppercase bg-cyan-500/10 text-cyan-400 px-3 py-1 rounded-full">Workflow Optimization</span>
+                <h2 class="text-2xl font-bold text-white">Logistics Automation</h2>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Built a tracking and scheduling console for logistics dispatch. Coordinates trucks, alerts client managers on arrival via automated SMS endpoints, and auto-generates shipping receipts and reports as PDF files.
+                </p>
+                <div class="flex flex-wrap gap-2 pt-2">
+                    <span class="text-[10px] text-gray-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/5">Python Celery</span>
+                    <span class="text-[10px] text-gray-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/5">Redis</span>
+                    <span class="text-[10px] text-gray-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/5">Django Admin</span>
+                </div>
+            </div>
+            <div class="p-6 border-t border-white/5 bg-white/2 flex justify-between items-center text-xs">
+                <a href="https://github.com/mayurkhaniya1/" target="_blank" class="text-gray-400 hover:text-white transition flex items-center gap-1.5"><i data-lucide="github" class="w-4 h-4"></i> Code Repository</a>
+                <span class="text-emerald-400 font-semibold flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Live</span>
+            </div>
+        </div>
+
+        <!-- Project 3: Learning Management System -->
+        <div class="glass-card glass-card-hover rounded-2xl border border-white/5 overflow-hidden flex flex-col justify-between">
+            <div class="p-6 sm:p-8 space-y-4">
+                <span class="text-[10px] font-semibold tracking-wider uppercase bg-purple-500/10 text-purple-400 px-3 py-1 rounded-full">E-Learning Webapp</span>
+                <h2 class="text-2xl font-bold text-white">Learning Management System</h2>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Designed an academic learning platform. Features course lists, student lesson status trackers, video file streaming loaders, and assignments upload buckets using media storage configurations.
+                </p>
+                <div class="flex flex-wrap gap-2 pt-2">
+                    <span class="text-[10px] text-gray-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/5">Django</span>
+                    <span class="text-[10px] text-gray-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/5">MySQL DB</span>
+                    <span class="text-[10px] text-gray-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/5">HTML/CSS</span>
+                </div>
+            </div>
+            <div class="p-6 border-t border-white/5 bg-white/2 flex justify-between items-center text-xs">
+                <a href="https://github.com/mayurkhaniya1/" target="_blank" class="text-gray-400 hover:text-white transition flex items-center gap-1.5"><i data-lucide="github" class="w-4 h-4"></i> Code Repository</a>
+                <span class="text-indigo-400 font-semibold flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span> Demo</span>
+            </div>
+        </div>
+
+        <!-- Project 4: Study Notes Sharing Platform -->
+        <div class="glass-card glass-card-hover rounded-2xl border border-white/5 overflow-hidden flex flex-col justify-between">
+            <div class="p-6 sm:p-8 space-y-4">
+                <span class="text-[10px] font-semibold tracking-wider uppercase bg-amber-500/10 text-amber-400 px-3 py-1 rounded-full">Resource Sharing</span>
+                <h2 class="text-2xl font-bold text-white">Study Notes Platform</h2>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    A peer-to-peer repository allowing students to upload exam preparation guides, notes PDFs, and resource documents. Includes category sorting, ratings, comments, and file download metrics.
+                </p>
+                <div class="flex flex-wrap gap-2 pt-2">
+                    <span class="text-[10px] text-gray-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/5">Django Forms</span>
+                    <span class="text-[10px] text-gray-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/5">SQLite/MySQL</span>
+                    <span class="text-[10px] text-gray-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/5">Bootstrap</span>
+                </div>
+            </div>
+            <div class="p-6 border-t border-white/5 bg-white/2 flex justify-between items-center text-xs">
+                <a href="https://github.com/mayurkhaniya1/" target="_blank" class="text-gray-400 hover:text-white transition flex items-center gap-1.5"><i data-lucide="github" class="w-4 h-4"></i> Code Repository</a>
+                <span class="text-emerald-400 font-semibold flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Live</span>
+            </div>
+        </div>
+
+        <!-- Project 5: News Posting Website -->
+        <div class="glass-card glass-card-hover rounded-2xl border border-white/5 overflow-hidden flex flex-col justify-between">
+            <div class="p-6 sm:p-8 space-y-4">
+                <span class="text-[10px] font-semibold tracking-wider uppercase bg-rose-500/10 text-rose-400 px-3 py-1 rounded-full">Publisher Portal</span>
+                <h2 class="text-2xl font-bold text-white">News Posting Website</h2>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    A blogging and news reporting dashboard supporting role-based staff permissions, editor approvals, image crops, and automated news feed rendering.
+                </p>
+                <div class="flex flex-wrap gap-2 pt-2">
+                    <span class="text-[10px] text-gray-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/5">Django Admin</span>
+                    <span class="text-[10px] text-gray-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/5">Pillow</span>
+                    <span class="text-[10px] text-gray-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/5">SEO Tags</span>
+                </div>
+            </div>
+            <div class="p-6 border-t border-white/5 bg-white/2 flex justify-between items-center text-xs">
+                <a href="https://github.com/mayurkhaniya1/" target="_blank" class="text-gray-400 hover:text-white transition flex items-center gap-1.5"><i data-lucide="github" class="w-4 h-4"></i> Code Repository</a>
+                <span class="text-emerald-400 font-semibold flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Live</span>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}

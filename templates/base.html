@@ -1,0 +1,90 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary SEO Metadata -->
+    <title>{% block title %}Mayur Khaniya | Premium AI Automation Engineer & Django Developer{% endblock %}</title>
+    <meta name="description" content="{% block meta_description %}Portfolio of Mayur Khaniya, a leading AI Automation Engineer, Django Backend Developer, and E-commerce Specialist creating premium digital products.{% endblock %}">
+    <meta name="keywords" content="Mayur Khaniya, AI Automation, Django, Python, MySQL, E-commerce Specialist, WhatsApp Bot, Custom API Development">
+    <meta name="author" content="Mayur Khaniya">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ request.build_absolute_uri }}">
+    <meta property="og:title" content="Mayur Khaniya | AI Automation Engineer & Django Developer">
+    <meta property="og:description" content="Engineering high-performing web platforms, intelligent WhatsApp chatbots, and business automation workflows with Django and MySQL.">
+    <meta property="og:image" content="{% static 'images/og-share.jpg' %}">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Mayur Khaniya | AI Automation Engineer & Django Developer">
+    <meta property="twitter:description" content="Engineering high-performing web platforms, intelligent WhatsApp chatbots, and business automation workflows.">
+    
+    <!-- Stylesheets -->
+    <!-- Tailwind CSS v4 Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#0b0f19',
+                        accentBlue: '#3b82f6',
+                        accentIndigo: '#6366f1',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-[#0b0f19] text-gray-200 min-h-screen flex flex-col selection:bg-indigo-500/30 selection:text-white">
+
+    <!-- Background glowing nodes -->
+    <div class="glow-blob w-[400px] h-[400px] bg-indigo-600/10 top-[-100px] left-[-100px] animate-pulse-slow"></div>
+    <div class="glow-blob w-[500px] h-[500px] bg-blue-600/10 bottom-[10%] right-[-100px] animate-pulse-slow"></div>
+
+    <!-- Navigation Bar -->
+    {% include 'navbar.html' %}
+
+    <!-- Django Flash Messages Alert Layer -->
+    {% if messages %}
+    <div class="fixed top-24 right-6 z-50 flex flex-col gap-3 max-w-sm">
+        {% for message in messages %}
+        <div class="p-4 rounded-xl border {% if message.tags == 'success' %}bg-emerald-500/10 border-emerald-500/20 text-emerald-400{% else %}bg-indigo-500/10 border-indigo-500/20 text-indigo-400{% endif %} flex items-start gap-3 shadow-2xl glass-card transition-all duration-300">
+            <i data-lucide="info" class="w-5 h-5 shrink-0 mt-0.5"></i>
+            <div>
+                <p class="text-sm font-medium">{{ message }}</p>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+    <!-- Main Content Area -->
+    <main class="flex-grow pt-24">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer Area -->
+    {% include 'footer.html' %}
+
+    <!-- Chatbot Widget Integration -->
+    {% include 'chatbot.html' %}
+
+    <!-- Scripts -->
+    <script src="{% static 'js/main.js' %}"></script>
+    <script src="{% static 'js/chatbot.js' %}"></script>
+    
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
